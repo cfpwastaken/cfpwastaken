@@ -30,9 +30,9 @@
 
     
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2023](https://github.com/gristlabs/grist-core/pull/2023#issuecomment-8097237264) in [gristlabs/grist-core](https://github.com/gristlabs/grist-core)
-2. 🗣 Commented on [#2023](https://github.com/gristlabs/grist-core/pull/2023#issuecomment-8028913605) in [gristlabs/grist-core](https://github.com/gristlabs/grist-core)
-3. 🗣 Commented on [#37](https://github.com/j0code/threadlet/pull/37#issuecomment-6506270399) in [j0code/threadlet](https://github.com/j0code/threadlet)
+1. 🗣 Commented on [#2023](https://github.com/gristlabs/grist-core/pull/2023#issuecomment-8101979397) in [gristlabs/grist-core](https://github.com/gristlabs/grist-core)
+2. 🗣 Commented on [#2023](https://github.com/gristlabs/grist-core/pull/2023#issuecomment-8097237264) in [gristlabs/grist-core](https://github.com/gristlabs/grist-core)
+3. 🗣 Commented on [#2023](https://github.com/gristlabs/grist-core/pull/2023#issuecomment-8028913605) in [gristlabs/grist-core](https://github.com/gristlabs/grist-core)
 4. 🔒 Closed issue [#32](https://github.com/j0code/threadlet/issues/32) in [j0code/threadlet](https://github.com/j0code/threadlet)
 5. 🎉 Merged PR [#36](https://github.com/j0code/threadlet/pull/36) in [j0code/threadlet](https://github.com/j0code/threadlet)
 <!--END_SECTION:activity-->
